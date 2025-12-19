@@ -25,8 +25,9 @@ EVAL_CONFIG = {
     "batch_size": 4,
 }
 
-# HuggingFace token (if needed for private models)
-HF_TOKEN = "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"
+# HuggingFace token (if needed for private models) - load from environment
+# Do NOT hardcode tokens in source. Set `HUGGINGFACE_TOKEN` in your environment
+HF_TOKEN = os.environ.get("HUGGINGFACE_TOKEN")
 
 
 def run_together_ai_pipeline():

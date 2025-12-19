@@ -81,8 +81,9 @@ EVAL_CONFIG = {
     "judge_model_id": "prometheus-eval/prometheus-7b-v2.0",  # LLM judge model
 }
 
-# HuggingFace Token (for model upload)
-HF_TOKEN = os.environ.get("HUGGINGFACE_TOKEN", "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")
+# HuggingFace Token (for model upload) — do NOT hardcode tokens in source.
+# Prefer setting the token in the environment: HUGGINGFACE_TOKEN
+HF_TOKEN = os.environ.get("HUGGINGFACE_TOKEN")
 
 
 # ============================================================================
