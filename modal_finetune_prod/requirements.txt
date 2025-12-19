@@ -1,0 +1,10 @@
+# Production Fine-Tuning Pipeline Requirements
+# Core dependencies are installed in Modal image
+# This file is for local development/testing
+
+modal>=0.64.0
+wandb>=0.16.0
+boto3>=1.34.0
+fastapi>=0.109.0
+pydantic>=2.5.0
+

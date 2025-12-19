@@ -1,0 +1,64 @@
+{
+  "pipeline_start_time": 1764305500,
+  "base_model": "Manjil246/my-testmodel",
+  "fine_tuned_model": "Manjil246/finetuned",
+  "test_set": "test.jsonl",
+  "pipeline_type": "together_ai_hf_models",
+  "base_model_evaluation_perplexity": {
+    "eval_set_hash": "54e5ac12f849ef9fbb3a0e8a365e785b1e287b5befea9b0e55f6ace589ae5a54",
+    "improved_score": 476663.875,
+    "metric": "perplexity",
+    "model_weights_hash": "d6c7539426642b4d1124b455570a34605b449edd8c4ea078d0814b82c207f8a9",
+    "evaluation_code_hash": "placeholder",
+    "timestamp": 1764305553,
+    "model_type": "causal_lm",
+    "num_samples": 30,
+    "signature": "5ed841becf85ed6b32ae54bcd076fbc5035460321afa07ff2ca9feed2777e2d8"
+  },
+  "baseline_perplexity": 476663.875,
+  "base_model_evaluation_f1": {
+    "status": "disabled"
+  },
+  "baseline_f1": NaN,
+  "fine_tuned_model_evaluation_perplexity": {
+    "eval_set_hash": "54e5ac12f849ef9fbb3a0e8a365e785b1e287b5befea9b0e55f6ace589ae5a54",
+    "improved_score": 20450.3359375,
+    "metric": "perplexity",
+    "model_weights_hash": "a73de9bd97194568407fb26596cca73ff23a12880f1723f2b09ff85b2090eb4d",
+    "evaluation_code_hash": "placeholder",
+    "timestamp": 1764305636,
+    "model_type": "causal_lm",
+    "num_samples": 30,
+    "signature": "557bc4c30467c7847415b6e83d3df03d270ae6527c71609e9de181c47c285739"
+  },
+  "improved_perplexity": 20450.3359375,
+  "fine_tuned_samples": 30,
+  "fine_tuned_model_evaluation_f1": {
+    "status": "disabled"
+  },
+  "improved_f1": NaN,
+  "final_output": {
+    "baseline_model": "Manjil246/my-testmodel",
+    "fine_tuned_model": "Manjil246/finetuned",
+    "test_set": "test.jsonl",
+    "eval_set_hash": "54e5ac12f849ef9fbb3a0e8a365e785b1e287b5befea9b0e55f6ace589ae5a54",
+    "metrics": {
+      "perplexity": {
+        "baseline_score": 476663.875,
+        "improved_score": 20450.3359,
+        "improvement_delta": 456213.5391,
+        "improvement_percentage": 95.71,
+        "is_improved": true
+      }
+    },
+    "overall_improvement_percentage": {
+      "perplexity": 95.71
+    },
+    "model_weights_hash": "a73de9bd97194568407fb26596cca73ff23a12880f1723f2b09ff85b2090eb4d",
+    "evaluation_code_hash": "placeholder",
+    "timestamp": 1764305636,
+    "signature": "557bc4c30467c7847415b6e83d3df03d270ae6527c71609e9de181c47c285739"
+  },
+  "pipeline_end_time": 1764305636,
+  "pipeline_duration_seconds": 136
+}

@@ -1,0 +1,101 @@
+================================================================================
+PIPELINE 2: TOGETHER.AI FINE-TUNED MODEL EVALUATION RESULTS
+================================================================================
+Date: 2025-01-27
+Pipeline Type: Together.ai Fine-tuned Model Evaluation (from HuggingFace)
+
+================================================================================
+CONFIGURATION
+================================================================================
+Base Model: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+Fine-tuned Model: Manjil246/my-testmodel-finetuned
+Test Set: test.jsonl (31 samples, messages format)
+Metric: Perplexity (lower is better)
+Evaluation Platform: Modal (A100 GPU)
+
+================================================================================
+EVALUATION RESULTS
+================================================================================
+
+1. BASE MODEL EVALUATION
+   Model: TinyLlama/TinyLlama-1.1B-Chat-v1.0
+   Perplexity Score: 476,663.88
+   Samples Processed: 30
+   Status: ✅ Completed
+
+2. FINE-TUNED MODEL EVALUATION
+   Model: Manjil246/my-testmodel-finetuned
+   Perplexity Score: 20,491.45
+   Samples Processed: 30
+   Status: ✅ Completed
+
+================================================================================
+COMPARISON & IMPROVEMENT
+================================================================================
+Baseline Score:        476,663.88
+Fine-tuned Score:       20,491.45
+Improvement Delta:     456,172.43
+Improvement Percentage: 95.70% decrease
+Status: ✅ IMPROVED
+
+Test Set Hash Verification: ✅ PASSED (same test set used for both evaluations)
+
+================================================================================
+INTERPRETATION
+================================================================================
+Perplexity measures how "surprised" or "uncertain" a model is when predicting
+the next token. Lower perplexity = better performance.
+
+- Base Model (476,663.88): Very high uncertainty, poor performance
+- Fine-tuned Model (20,491.45): ~23x improvement, much more confident predictions
+
+The fine-tuned model shows significant improvement (95.70% reduction in 
+perplexity), indicating that the fine-tuning process successfully adapted the
+model to the test data patterns.
+
+Note: While 20,491 is still relatively high (excellent models typically have
+perplexity in the 5-50 range), this represents substantial progress from the
+base model's performance.
+
+================================================================================
+SYNCORA FORMAT OUTPUT
+================================================================================
+{
+  "baseline_model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "fine_tuned_model": "Manjil246/my-testmodel-finetuned",
+  "metric": "perplexity",
+  "test_set": "test.jsonl",
+  "eval_set_hash": "54e5ac12f849ef9fbb3a0e8a365e785b1e287b5befea9b0e55f6ace589ae5a54",
+  "baseline_score": 476663.875,
+  "improved_score": 20491.4492,
+  "improvement_delta": 456172.4258,
+  "model_weights_hash": "b35d56323c929bb4f3f8374985eaab91832c42a0cb694542f8912940b0f54ac9",
+  "evaluation_code_hash": "placeholder",
+  "timestamp": 1764222592,
+  "signature": "b67ec14615fb5cc0bc7325b19a3b8b44e4d0b3baf51cbbc0f6b041369822c344"
+}
+
+================================================================================
+TECHNICAL DETAILS
+================================================================================
+- Evaluation Duration: 135 seconds
+- Batch Size: 4
+- Max Length: 512 tokens
+- Model Type: Causal Language Model
+- Test Set Format: JSONL with messages format
+  - Format: {"messages": [{"role": "user", "content": "..."}, 
+                          {"role": "assistant", "content": "..."}]}
+
+================================================================================
+FILES
+================================================================================
+- Pipeline Script: pipeline2_together_ai.py
+- Evaluation Function: modal_evaluation.py
+- Test Set: test.jsonl
+- Results JSON: pipeline2_together_ai_results.json
+- This Summary: pipeline2_evaluation_results.txt
+
+================================================================================
+END OF REPORT
+================================================================================
+
